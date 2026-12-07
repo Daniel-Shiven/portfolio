@@ -77,7 +77,7 @@ $$
 h_4=h_3=\boxed{269.85\text{ kJ/kg}}
 $$
 
-At 5°C, the saturated liquid and vapor enthalpies are 206.51 kJ/kg and 366.52 kJ/kg, respectively. Since $h_f<h_4<h_g$, state 4 is a saturated liquid-vapor mixture.
+At 5°C, the saturated liquid and vapor enthalpies are 206.51 kJ/kg and 366.52 kJ/kg, respectively. Since hf < h4 < hg, state 4 is a saturated liquid-vapor mixture.
 
 $$
 x_4=\frac{h_4-h_f}{h_g-h_f}=\frac{269.85-206.51}{366.52-206.51}=\boxed{0.39585}
