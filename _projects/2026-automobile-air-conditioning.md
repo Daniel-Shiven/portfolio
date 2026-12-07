@@ -146,10 +146,10 @@ Since h_2>h_g at the condenser pressure (395.9433 > 391.98 kJ/kg), the refrigera
 | State | Pressure (bar) | Temperature | Phase | Enthalpy (kJ/kg) | Quality |
 |----|---:|---:|----|---:|----:|
 | 1 | 3.73075 | 5°C | Saturated vapor | 366.52 | 1 |
-| 2s | 13.02300 | 50°C | Liquid-vapor mixture | 388.5875 | 0.97222 |
-| 2 | 13.02300 | >50°C | Superheated vapor | 395.9433 | N/A |
+| 2s | 13.02300 | 50°C | Liquid-vapor mixture | 388.59 | 0.972 |
+| 2 | 13.02300 | >50°C | Superheated vapor | 395.94 | N/A |
 | 3 | 13.02300 | 50°C | Saturated liquid | 269.85 | 0 |
-| 4 | 3.73075 | 5°C | Liquid-vapor mixture | 269.85 | 0.39585 |
+| 4 | 3.73075 | 5°C | Liquid-vapor mixture | 269.85 | 0.396 |
 
 Additional compressor inlet properties:
 
@@ -214,18 +214,17 @@ $$
 | Parameter | R-134a | R-1234yf | Change |
 |---|---:|---:|---:|
 | Cooling capacity (kW) | 6.50 | 6.50 | 0% |
-| Evaporator pressure (bar abs.) | 3.626 | 3.73075 | +2.89% |
-| Condenser pressure (bar abs.) | 13.189 | 13.023 | -1.26% |
+| Evaporator pressure (bar) | 3.626 | 3.73075 | +2.89% |
+| Condenser pressure (bar) | 13.189 | 13.023 | -1.26% |
 | Compressor pressure ratio | 3.64 | 3.491 | -4.10% |
 | Refrigeration effect (kJ/kg) | 129.20 | 96.67 | -25.18% |
 | Refrigerant mass flow rate (kg/s) | 0.05031 | 0.067239 | +33.65% |
-| Compressor discharge enthalpy (kJ/kg) | 286.22 | 395.9433 | — |
+| Compressor discharge enthalpy (kJ/kg) | 286.22 | 395.9433 | 0% |
 | Compressor power (kW) | 1.79 | 1.9784 | +10.52% |
 | Cooling COP | 3.63 | 3.2855 | -9.49% |
 | Condenser heat rejection (kW) | 8.29 | 8.4784 | +2.27% |
 | Compressor inlet volume flow (m³/h) | 10.19 | 11.6758 | +14.58% |
 
-Absolute enthalpy values are included for completeness but are not compared by percentage because the refrigerant property tables use different reference states.
 
 ### Compressor Displacement
 
