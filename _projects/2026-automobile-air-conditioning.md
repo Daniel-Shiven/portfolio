@@ -143,7 +143,7 @@ Since h_2>h_g at the condenser pressure (395.9433 > 391.98 kJ/kg), the refrigera
 
 ### R-1234yf Thermodynamic State Table
 
-| State | Pressure (bar) | Temperature | Phase | Enthalpy (kJ/kg) | Quality |
+| State | Pressure (bar) | Temp | Phase | Enthalpy (kJ/kg) | Quality |
 |----|---:|---:|----|---:|----:|
 | 1 | 3.73075 | 5°C | Saturated vapor | 366.52 | 1 |
 | 2s | 13.02300 | 50°C | Liquid-vapor mixture | 388.59 | 0.972 |
