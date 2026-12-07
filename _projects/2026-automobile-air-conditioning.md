@@ -205,7 +205,7 @@ $$
 
 ### Performance Comparison
 
-The R-1234yf system is compared against the supplied R-134a baseline. Percentage changes are calculated relative to the baseline system using:
+Percentage changes are calculated relative to the R-134a baseline:
 
 $$
 \%\Delta X=\frac{X_{\mathrm{1234yf}}-X_{\mathrm{134a}}}{X_{\mathrm{134a}}}\times100
@@ -214,16 +214,16 @@ $$
 | Parameter | R-134a | R-1234yf | Change |
 |---|---:|---:|---:|
 | Cooling capacity (kW) | 6.50 | 6.50 | 0% |
-| Evaporator pressure (bar) | 3.626 | 3.73075 | +2.89% |
-| Condenser pressure (bar) | 13.189 | 13.023 | -1.26% |
-| Compressor pressure ratio | 3.64 | 3.491 | -4.10% |
+| Evaporator pressure (bar abs.) | 3.626 | 3.73075 | +2.89% |
+| Condenser pressure (bar abs.) | 13.189 | 13.023 | -1.26% |
+| Compressor pressure ratio | 3.64 | 3.491 | -4.09% |
 | Refrigeration effect (kJ/kg) | 129.20 | 96.67 | -25.18% |
 | Refrigerant mass flow rate (kg/s) | 0.05031 | 0.067239 | +33.65% |
-| Compressor discharge enthalpy (kJ/kg) | 286.22 | 395.9433 | 0% |
 | Compressor power (kW) | 1.79 | 1.9784 | +10.52% |
 | Cooling COP | 3.63 | 3.2855 | -9.49% |
 | Condenser heat rejection (kW) | 8.29 | 8.4784 | +2.27% |
 | Compressor inlet volume flow (m³/h) | 10.19 | 11.6758 | +14.58% |
+| Relative compressor displacement | 1.000 | 1.1458 | +14.58% |
 
 
 ### Compressor Displacement
