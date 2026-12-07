@@ -63,7 +63,7 @@ $$
 
 ### State 3 - Condenser Outlet
 
-The refrigerant exits the condenser as a saturated liquid at 50°C ($x_3=0$). From the saturated-temperature table:
+The refrigerant exits the condenser as a saturated liquid at 50°C (x_3=0). From the saturated-temperature table:
 
 $$
 h_3=h_f=\boxed{269.85\text{ kJ/kg}}
@@ -139,7 +139,7 @@ $$
 \boxed{h_2=395.9433\text{ kJ/kg}}
 $$
 
-Since $h_2>h_g$ at the condenser pressure (395.9433 > 391.98 kJ/kg), the refrigerant exits the actual compressor as a superheated vapor.
+Since h_2>h_g at the condenser pressure (395.9433 > 391.98 kJ/kg), the refrigerant exits the actual compressor as a superheated vapor.
 
 ### R-1234yf Thermodynamic State Table
 
