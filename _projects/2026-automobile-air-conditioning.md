@@ -143,12 +143,12 @@ Since h_2>h_g at the condenser pressure (395.9433 > 391.98 kJ/kg), the refrigera
 
 ### R-1234yf Thermodynamic State Table
 
-| State | Pressure (bar abs.) | Temperature | Phase | Enthalpy (kJ/kg) | Quality |
-|---|---:|---:|---|---:|---:|
+| State | Pressure (bar) | Temperature | Phase | Enthalpy (kJ/kg) | Quality |
+|----|---:|---:|----|---:|----:|
 | 1 | 3.73075 | 5°C | Saturated vapor | 366.52 | 1 |
-| 2s | 13.023 | 50°C | Liquid-vapor mixture | 388.5875 | 0.97222 |
-| 2 | 13.023 | >50°C | Superheated vapor | 395.9433 | N/A |
-| 3 | 13.023 | 50°C | Saturated liquid | 269.85 | 0 |
+| 2s | 13.02300 | 50°C | Liquid-vapor mixture | 388.5875 | 0.97222 |
+| 2 | 13.02300 | >50°C | Superheated vapor | 395.9433 | N/A |
+| 3 | 13.02300 | 50°C | Saturated liquid | 269.85 | 0 |
 | 4 | 3.73075 | 5°C | Liquid-vapor mixture | 269.85 | 0.39585 |
 
 Additional compressor inlet properties:
