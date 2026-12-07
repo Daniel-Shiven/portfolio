@@ -242,7 +242,7 @@ $$
 \boxed{\%\Delta V_d=+14.58\%}
 $$
 
-The compressor displacement must increase by approximately 14.58% to maintain the required cooling capacity at the same rotational speed and volumetric efficiency.
+The compressor displacement must increase by approximately 14.58% to maintain the required cooling capacity.
 
 ### Engineering Discussion
 
