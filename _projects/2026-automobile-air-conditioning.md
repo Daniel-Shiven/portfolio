@@ -27,8 +27,6 @@ $$
 P_2=P_3=P_{\mathrm{sat}}(50^\circ\mathrm{C})=\boxed{13.023\text{ bar}}
 $$
 
-Both temperatures are explicitly listed in the property table, so interpolation is not required. All pressures are absolute.
-
 ### Compressor Pressure Ratio
 
 For the R-1234yf system:
@@ -49,7 +47,7 @@ The R-1234yf system operates at a slightly lower compressor pressure ratio despi
 
 ### State 1 - Compressor Inlet
 
-The refrigerant enters the compressor as a saturated vapor at 5°C ($x_1=1$). From the saturated-temperature table:
+The refrigerant enters the compressor as a saturated vapor at 5°C (x_1=1). From the saturated-temperature table:
 
 $$
 h_1=h_g=\boxed{366.52\text{ kJ/kg}}
