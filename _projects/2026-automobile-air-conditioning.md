@@ -226,8 +226,6 @@ $$
 | Compressor inlet volume flow (m³/h) | 10.19 | 11.6758 | +14.58% |
 | Relative compressor displacement | 1.000 | 1.1458 | +14.58% |
 
-N/A as
-
 ### Compressor Displacement
 
 The required compressor displacement can be determined from:
